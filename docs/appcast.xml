@@ -3,6 +3,28 @@
     <channel>
         <title>Gezer</title>
         <item>
+            <title>0.4.10</title>
+            <pubDate>Thu, 03 Dec 2026 17:43:35 +0300</pubDate>
+            <sparkle:version>352</sparkle:version>
+            <sparkle:shortVersionString>0.4.10</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/ozgurozcan-afl/gezer-web/releases/download/v0.4.10/Gezer-0.4.10.dmg" length="17941439" type="application/octet-stream" sparkle:edSignature="0jlQ57hN/tXcNcm1tf/0MLm6cX5zMnfakzfqouhtXDQcccEaxtBIEjmLgOleUG0cSQzE4geRsR8Fi+yV5zBNCQ=="></enclosure>
+            <description xml:lang="en"><![CDATA[<!doctype html>
+<html><head><meta charset="utf-8"></head><body>
+<h3>Added</h3>
+<ul>
+<li><b>Help › Gezer Help (⌘?):</b> built-in help in English and Turkish covering every window, menu and tool, plus a Keyboard Shortcuts page. (#99)</li>
+</ul>
+</body></html>]]></description>
+            <description xml:lang="tr"><![CDATA[<!doctype html>
+<html><head><meta charset="utf-8"></head><body>
+<h3>Eklenenler</h3>
+<ul>
+<li><b>Yardım › Gezer Yardım (⌘?):</b> Türkçe ve İngilizce yerleşik yardım; tüm pencereler, menüler ve araçlar anlatılıyor. Klavye kısayolları sayfası da var. (#99)</li>
+</ul>
+</body></html>]]></description>
+        </item>
+        <item>
             <title>0.4.9</title>
             <pubDate>Thu, 03 Dec 2026 13:19:26 +0300</pubDate>
             <sparkle:version>343</sparkle:version>
