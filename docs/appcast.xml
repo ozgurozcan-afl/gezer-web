@@ -3,6 +3,22 @@
     <channel>
         <title>Gezer</title>
         <item>
+            <title>0.4.8</title>
+            <pubDate>Thu, 03 Dec 2026 12:06:21 +0300</pubDate>
+            <sparkle:version>330</sparkle:version>
+            <sparkle:shortVersionString>0.4.8</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<!doctype html>
+<html><head><meta charset="utf-8"></head><body>
+<h3>Düzeltilenler</h3>
+<ul>
+<li>Slayt gösterisi videolu klasörlerde artık çökmüyor. (#92)</li>
+</ul>
+</body></html>
+]]></description>
+            <enclosure url="https://github.com/ozgurozcan-afl/gezer-web/releases/download/v0.4.8/Gezer-0.4.8.dmg" length="16938698" type="application/octet-stream" sparkle:edSignature="UZfIMiTL8oR8hvHbf9GtQociBHjBvQ7MlxFtzTmgh/5eYOWsedQwoBOpTEGOJfgNh8GuRYtUa4tEFvS71GB9Cw=="></enclosure>
+        </item>
+        <item>
             <title>0.4.7</title>
             <pubDate>Tue, 24 Nov 2026 18:40:58 +0300</pubDate>
             <sparkle:version>327</sparkle:version>
