@@ -3,6 +3,44 @@
     <channel>
         <title>Gezer</title>
         <item>
+            <title>0.4.9</title>
+            <pubDate>Thu, 03 Dec 2026 13:19:26 +0300</pubDate>
+            <sparkle:version>343</sparkle:version>
+            <sparkle:shortVersionString>0.4.9</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/ozgurozcan-afl/gezer-web/releases/download/v0.4.9/Gezer-0.4.9.dmg" length="17725735" type="application/octet-stream" sparkle:edSignature="CWPQFnyvUEJ+QTER1E50mT+Jz+uc3KKUPcVZLrgoXH0w89vb+8a2AZ88bbLqczhDsmWtg5G/ijGNnvjp1vBGDA=="></enclosure>
+            <description xml:lang="en"><![CDATA[<!doctype html>
+<html><head><meta charset="utf-8"></head><body>
+<h3>Added</h3>
+<ul>
+<li><b>Text in images search:</b> the new "Text in Images" search scope finds screenshots, photos and scans by the text in them (Turkish and English, read on this Mac, no network). The preview pane shows the text of the selected image. (#94)</li>
+<li><b>Tools › Free Up Space…</b> lists what you can clean up: old installers, large old downloads, big files, caches, developer leftovers, duplicates and the Trash. Nothing is pre-checked; checked items go to the Trash and ⌘Z undoes it. (#95)</li>
+<li><b>Convert Video…</b> (right-click a video): make it smaller, convert to MP4, extract the audio (M4A) or make a GIF. The original is never changed. (#96)</li>
+<li><b>Organize by Date…</b> moves or copies photos and videos into date folders such as <code>2025/03</code>, keeping Live Photos and sidecar files together. (#97)</li>
+<li><b>Compress with Password…</b> creates an AES-256 zip or an encrypted disk image; Gezer asks for the password when opening a protected zip. (#98)</li>
+</ul>
+<h3>Changed</h3>
+<ul>
+<li>Release notes are now in English and Turkish. (#93)</li>
+</ul>
+</body></html>]]></description>
+            <description xml:lang="tr"><![CDATA[<!doctype html>
+<html><head><meta charset="utf-8"></head><body>
+<h3>Eklenenler</h3>
+<ul>
+<li><b>Resimlerdeki yazıyla arama:</b> yeni "Resimlerdeki yazı" arama kapsamı ekran görüntülerini, fotoğrafları ve taramaları içlerindeki yazıyla buluyor (Türkçe ve İngilizce; bu Mac'te okunuyor, internete bir şey gitmiyor). Önizleme bölmesi seçili resmin yazısını gösteriyor. (#94)</li>
+<li><b>Araçlar › Yer Aç…</b> temizlenebilecekleri listeliyor: eski kurulum dosyaları, uzun süredir açılmamış büyük indirmeler, büyük dosyalar, önbellekler, geliştirici artıkları, kopyalar ve Çöp Sepeti. Hiçbir şey önceden seçili gelmiyor; seçilenler Çöp Sepeti'ne taşınıyor, ⌘Z geri alıyor. (#95)</li>
+<li><b>Videoyu Dönüştür…</b> (videoya sağ tıklayın): küçültme, MP4'e çevirme, sesi ayırma (M4A) ya da GIF yapma. Özgün dosyaya dokunulmuyor. (#96)</li>
+<li><b>Tarihe Göre Düzenle…</b> fotoğraf ve videoları <code>2025/03</code> gibi tarih klasörlerine taşıyor ya da kopyalıyor; Live Photo'lar ve yan dosyalar bir arada kalıyor. (#97)</li>
+<li><b>Parolayla Sıkıştır…</b> AES-256 şifreli zip ya da şifreli disk görüntüsü oluşturuyor; Gezer parolalı bir zip'i açarken parola soruyor. (#98)</li>
+</ul>
+<h3>Değişenler</h3>
+<ul>
+<li>Sürüm notları artık İngilizce ve Türkçe. (#93)</li>
+</ul>
+</body></html>]]></description>
+        </item>
+        <item>
             <title>0.4.8</title>
             <pubDate>Thu, 03 Dec 2026 12:06:21 +0300</pubDate>
             <sparkle:version>330</sparkle:version>
