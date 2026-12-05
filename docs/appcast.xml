@@ -3,6 +3,28 @@
     <channel>
         <title>Gezer</title>
         <item>
+            <title>0.4.11</title>
+            <pubDate>Sat, 05 Dec 2026 12:50:05 +0300</pubDate>
+            <sparkle:version>357</sparkle:version>
+            <sparkle:shortVersionString>0.4.11</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/ozgurozcan-afl/gezer-web/releases/download/v0.4.11/Gezer-0.4.11.dmg" length="17942128" type="application/octet-stream" sparkle:edSignature="691wCOwzO/5B/0KIUKmdVjCVlhFOmz5aATjUgborGUXHcHu+NZ0rgSivRAR46u42VIk4FDy7SsBigr+EET3oAA=="></enclosure>
+            <description xml:lang="en"><![CDATA[<!doctype html>
+<html><head><meta charset="utf-8"></head><body>
+<h3>Fixed</h3>
+<ul>
+<li><b>Details view:</b> dragging a selected file by its name or icon to another window (another Gezer window, Finder, Mail…) sometimes did nothing, more often after the app had been open a while. Drags from the Details view now start the same way as in the icon views. (#102)</li>
+</ul>
+</body></html>]]></description>
+            <description xml:lang="tr"><![CDATA[<!doctype html>
+<html><head><meta charset="utf-8"></head><body>
+<h3>Düzeltilenler</h3>
+<ul>
+<li><b>Ayrıntılar görünümü:</b> seçili bir dosyayı adından ya da simgesinden tutup başka bir pencereye (başka bir Gezer penceresi, Finder, Mail…) sürüklemek bazen hiçbir şey yapmıyordu; uygulama bir süre açık kaldıktan sonra daha sık oluyordu. Ayrıntılar görünümünden sürükleme artık simge görünümlerindekiyle aynı şekilde başlıyor. (#102)</li>
+</ul>
+</body></html>]]></description>
+        </item>
+        <item>
             <title>0.4.10</title>
             <pubDate>Thu, 03 Dec 2026 17:43:35 +0300</pubDate>
             <sparkle:version>352</sparkle:version>
